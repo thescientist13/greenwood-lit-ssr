@@ -33,6 +33,7 @@
   "dependencies": {
     "@lit-labs/ssr": "^4.1.0",
     "@lit-labs/ssr-dom-shim": "^1.6.0",
+    "@uswds/web-components": "^0.0.1-alpha",
     "lit": "^3.3.3"
   },
   "devDependencies": {
