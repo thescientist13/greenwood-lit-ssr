@@ -4,14 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-patchedDependencies:
-  '@greenwood/cli@0.35.0-alpha.3':
-    hash: c49a97bf2bd0cd1ea87c2f0c9a71521d60c7a0f6fa1fef091e22cabce52a815a
-    path: patches/@greenwood__cli@0.35.0-alpha.3.patch
-  '@greenwood/plugin-renderer-lit@0.35.0-alpha.3':
-    hash: 8ec098e29f860fa5982f425f06952908c7e0907be8572cb9ea1ca34269588a04
-    path: patches/@greenwood__plugin-renderer-lit@0.35.0-alpha.3.patch
-
 importers:
 
   .:
@@ -21,22 +13,22 @@ importers:
         version: 3.3.3
     devDependencies:
       '@greenwood/cli':
-        specifier: ^0.35.0-alpha.3
-        version: 0.35.0-alpha.3(patch_hash=c49a97bf2bd0cd1ea87c2f0c9a71521d60c7a0f6fa1fef091e22cabce52a815a)
+        specifier: ^0.35.0-alpha.4
+        version: 0.35.0-alpha.4
       '@greenwood/plugin-adapter-vercel':
-        specifier: ^0.35.0-alpha.3
-        version: 0.35.0-alpha.3(@greenwood/cli@0.35.0-alpha.3(patch_hash=c49a97bf2bd0cd1ea87c2f0c9a71521d60c7a0f6fa1fef091e22cabce52a815a))
+        specifier: ^0.35.0-alpha.4
+        version: 0.35.0-alpha.4(@greenwood/cli@0.35.0-alpha.4)
       '@greenwood/plugin-renderer-lit':
-        specifier: ^0.35.0-alpha.3
-        version: 0.35.0-alpha.3(patch_hash=8ec098e29f860fa5982f425f06952908c7e0907be8572cb9ea1ca34269588a04)(@greenwood/cli@0.35.0-alpha.3(patch_hash=c49a97bf2bd0cd1ea87c2f0c9a71521d60c7a0f6fa1fef091e22cabce52a815a))(lit@3.3.3)
+        specifier: ^0.35.0-alpha.4
+        version: 0.35.0-alpha.4(@greenwood/cli@0.35.0-alpha.4)(lit@3.3.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
 
 packages:
 
-  '@greenwood/cli@0.35.0-alpha.3':
-    resolution: {integrity: sha512-l7n1Pnnvzi0eeLXa3bdek5Xjq6ENcmPLP+UphIPjXRQldqIWlPopL2eA1RfnG3y06RpRaaM2ajBGmgE7Lmg2hQ==}
+  '@greenwood/cli@0.35.0-alpha.4':
+    resolution: {integrity: sha512-3sbx8kN/tPIB2+VLiXxCip8hEfreYoYUVRyt28b4AFVIExmzptTtd/x7TPK6E6LiDaLIb4xioSl9RzQayeKT+Q==}
     engines: {deno: ^2.9.3, node: '>=24.13.1'}
     hasBin: true
     peerDependencies:
@@ -45,13 +37,13 @@ packages:
       '@rollup/wasm-node':
         optional: true
 
-  '@greenwood/plugin-adapter-vercel@0.35.0-alpha.3':
-    resolution: {integrity: sha512-Pya0HZcfuJNaWYzHMFRO03XkaaYp0DUbtxke2mDKrJLTiMPgT4XpGgtOBwR8lR8ArOU0mRHuaXYT9WjGx4rjEg==}
+  '@greenwood/plugin-adapter-vercel@0.35.0-alpha.4':
+    resolution: {integrity: sha512-nIWYiLX3it/vqMCv2Z1mgrtVZYO/L7jO53srYHtEcbooQY+Mnc9ByBT8L7TolMVf6rLTUzMl0+k40+s5S62xXA==}
     peerDependencies:
       '@greenwood/cli': ^0.34.0
 
-  '@greenwood/plugin-renderer-lit@0.35.0-alpha.3':
-    resolution: {integrity: sha512-RFT9jGBPE3qUzSHHg4PKwpA6HuuY73XJdenLRCeIwi/lDKUyz9/8wkD2Yk8DwkaD4WecQEkfnGfaHKE5iuYqNQ==}
+  '@greenwood/plugin-renderer-lit@0.35.0-alpha.4':
+    resolution: {integrity: sha512-vt59JMq8eJ3uyDihoxS2HSfwNbqsgHc3JIfofoP0hVH2S1X5ofPZc2NX7Ng4wSyNfoDX39Mr13BhXdDDNC334g==}
     peerDependencies:
       '@greenwood/cli': ^0.34.0
       lit: ^3.3.3
@@ -348,8 +340,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  amaro@1.1.10:
-    resolution: {integrity: sha512-ceFv+QA3SlhFsn0hu8Q8oyj36YZdIgoJFpyS2sGJGK2dyncwcMWuBlNzhXfc1oLWtbDWM2Ol2rrzOYa+HNyEjg==}
+  amaro@1.3.0:
+    resolution: {integrity: sha512-AuQra8VNxiToMaXpQWLEeDZZqo13unyNvKq81VhdtIh0cO9ZE+fElw+rpwrdVwjzomaqB40bin8ycHmoLlhvoQ==}
     engines: {node: '>=22'}
 
   any-promise@1.3.0:
@@ -938,8 +930,8 @@ packages:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
 
-  wc-compiler@0.22.3:
-    resolution: {integrity: sha512-bXBgjRVuZT3oh0B+Tok00lSWZ0/Wd2LUzWP2W0Gj0mOmYLHm7w/iRzBTFQRkCKs+bg4liyqR+TZMUdvlG82dRw==}
+  wc-compiler@0.23.0:
+    resolution: {integrity: sha512-paqenNTcn/Xv3H5/rH/ZH8EmQ1/2yG4VggiST8kNTo/vhFhHQf4fVFIe5HCb0v9BHgr4RnEMb430f/yWFrkQsg==}
     engines: {node: '>=18'}
 
   web-streams-polyfill@3.3.3:
@@ -966,14 +958,14 @@ packages:
 
 snapshots:
 
-  '@greenwood/cli@0.35.0-alpha.3(patch_hash=c49a97bf2bd0cd1ea87c2f0c9a71521d60c7a0f6fa1fef091e22cabce52a815a)':
+  '@greenwood/cli@0.35.0-alpha.4':
     dependencies:
       '@rollup/plugin-commonjs': 28.0.9(rollup@4.62.2)
       '@rollup/plugin-node-resolve': 15.3.1(rollup@4.62.2)
       '@rollup/plugin-terser': 0.4.4(rollup@4.62.2)
       acorn: 8.17.0
       acorn-walk: 8.3.5
-      amaro: 1.1.10
+      amaro: 1.3.0
       css-tree: 3.2.1
       es-module-shims: 1.10.1
       front-matter: 4.0.2
@@ -982,18 +974,18 @@ snapshots:
       livereload: 0.9.3
       node-html-parser: 7.1.0
       rollup: 4.62.2
-      wc-compiler: 0.22.3
+      wc-compiler: 0.23.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@greenwood/plugin-adapter-vercel@0.35.0-alpha.3(@greenwood/cli@0.35.0-alpha.3(patch_hash=c49a97bf2bd0cd1ea87c2f0c9a71521d60c7a0f6fa1fef091e22cabce52a815a))':
+  '@greenwood/plugin-adapter-vercel@0.35.0-alpha.4(@greenwood/cli@0.35.0-alpha.4)':
     dependencies:
-      '@greenwood/cli': 0.35.0-alpha.3(patch_hash=c49a97bf2bd0cd1ea87c2f0c9a71521d60c7a0f6fa1fef091e22cabce52a815a)
+      '@greenwood/cli': 0.35.0-alpha.4
 
-  '@greenwood/plugin-renderer-lit@0.35.0-alpha.3(patch_hash=8ec098e29f860fa5982f425f06952908c7e0907be8572cb9ea1ca34269588a04)(@greenwood/cli@0.35.0-alpha.3(patch_hash=c49a97bf2bd0cd1ea87c2f0c9a71521d60c7a0f6fa1fef091e22cabce52a815a))(lit@3.3.3)':
+  '@greenwood/plugin-renderer-lit@0.35.0-alpha.4(@greenwood/cli@0.35.0-alpha.4)(lit@3.3.3)':
     dependencies:
-      '@greenwood/cli': 0.35.0-alpha.3(patch_hash=c49a97bf2bd0cd1ea87c2f0c9a71521d60c7a0f6fa1fef091e22cabce52a815a)
+      '@greenwood/cli': 0.35.0-alpha.4
       '@lit-labs/ssr': 4.1.0
       '@lit-labs/ssr-client': 1.1.8
       lit: 3.3.3
@@ -1272,7 +1264,7 @@ snapshots:
 
   acorn@8.17.0: {}
 
-  amaro@1.1.10: {}
+  amaro@1.3.0: {}
 
   any-promise@1.3.0: {}
 
@@ -1883,7 +1875,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  wc-compiler@0.22.3:
+  wc-compiler@0.23.0:
     dependencies:
       '@projectevergreen/acorn-jsx-esm': 0.1.0(acorn@8.17.0)
       acorn: 8.17.0
