@@ -20,6 +20,9 @@
     "Lit"
   ],
   "packageManager": "pnpm@10.16.1",
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "NODE_OPTIONS='--import @greenwood/cli/register' greenwood develop",
     "build": "NODE_OPTIONS='--import @greenwood/cli/register' greenwood build",
@@ -31,9 +34,9 @@
     "lit": "^3.3.3"
   },
   "devDependencies": {
-    "@greenwood/cli": "^0.34.0",
-    "@greenwood/plugin-adapter-vercel": "^0.34.0",
-    "@greenwood/plugin-renderer-lit": "^0.34.0",
+    "@greenwood/cli": "^0.35.0-alpha.6",
+    "@greenwood/plugin-adapter-vercel": "^0.35.0-alpha.6",
+    "@greenwood/plugin-renderer-lit": "^0.35.0-alpha.6",
     "typescript": "^6.0.3"
   }
 }
