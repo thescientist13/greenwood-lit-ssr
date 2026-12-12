@@ -13,22 +13,22 @@ importers:
         version: 3.3.3
     devDependencies:
       '@greenwood/cli':
-        specifier: ^0.35.0-alpha.5
-        version: 0.35.0-alpha.5
+        specifier: ^0.35.0-alpha.6
+        version: 0.35.0-alpha.6
       '@greenwood/plugin-adapter-vercel':
-        specifier: ^0.35.0-alpha.5
-        version: 0.35.0-alpha.5(@greenwood/cli@0.35.0-alpha.5)
+        specifier: ^0.35.0-alpha.6
+        version: 0.35.0-alpha.6(@greenwood/cli@0.35.0-alpha.6)
       '@greenwood/plugin-renderer-lit':
-        specifier: ^0.35.0-alpha.5
-        version: 0.35.0-alpha.5(@greenwood/cli@0.35.0-alpha.5)(lit@3.3.3)
+        specifier: ^0.35.0-alpha.6
+        version: 0.35.0-alpha.6(@greenwood/cli@0.35.0-alpha.6)(lit@3.3.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
 
 packages:
 
-  '@greenwood/cli@0.35.0-alpha.5':
-    resolution: {integrity: sha512-R2JE6/E7/+y5Y+aRo9gj6yaBF+xA4JyCDYL3k3uSrMlSMoZYY+77ydYu/jAJ9D3n66/8LwCYFun+ocAFyBrtqg==}
+  '@greenwood/cli@0.35.0-alpha.6':
+    resolution: {integrity: sha512-82LDFVsvHDqlA/EO29gc9cc2rpUkArqBGzMRTvZHkRu3zQ1Ng72jZEeoOvV+MlDNaShzzFEbpQpuXr1LnNwa7w==}
     engines: {deno: ^2.9.3, node: '>=24.13.1'}
     hasBin: true
     peerDependencies:
@@ -37,13 +37,13 @@ packages:
       '@rollup/wasm-node':
         optional: true
 
-  '@greenwood/plugin-adapter-vercel@0.35.0-alpha.5':
-    resolution: {integrity: sha512-cBGLTggBqIL0PLGJlbj+JwqSjNRwFRbmsWBKDzi5kdCj26q1XhEVcFtcc81tAPN+cKXPO8Yoh3/+KX3AiQYPZw==}
+  '@greenwood/plugin-adapter-vercel@0.35.0-alpha.6':
+    resolution: {integrity: sha512-HhIfqxvewMkw17tuhfPtrQtu2vmCv7fDttJGmuA0p/rB1ptggPOAABV7VjsWsOfGgfUb0cypT0tKIk3G/rE/WA==}
     peerDependencies:
       '@greenwood/cli': ^0.34.0
 
-  '@greenwood/plugin-renderer-lit@0.35.0-alpha.5':
-    resolution: {integrity: sha512-AJdjppvMmB/3dycZQq47QOhGX4+GK+WF00zbq0Gso3iYjnRxb/rOI43/y60TBKRVs7Xv5qFc8krzFjsiuMHU2g==}
+  '@greenwood/plugin-renderer-lit@0.35.0-alpha.6':
+    resolution: {integrity: sha512-rnHueZUdEhYSzLyDnWd8tsOjxqK87DzWUItHMMZ1D+p5k+iC6Mcj3EYJG2k0ap47L/4mpwUYeWdhwr1pD70HCg==}
     peerDependencies:
       '@greenwood/cli': ^0.34.0
       lit: ^3.3.3
@@ -958,7 +958,7 @@ packages:
 
 snapshots:
 
-  '@greenwood/cli@0.35.0-alpha.5':
+  '@greenwood/cli@0.35.0-alpha.6':
     dependencies:
       '@rollup/plugin-commonjs': 28.0.9(rollup@4.62.2)
       '@rollup/plugin-node-resolve': 15.3.1(rollup@4.62.2)
@@ -979,13 +979,13 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@greenwood/plugin-adapter-vercel@0.35.0-alpha.5(@greenwood/cli@0.35.0-alpha.5)':
+  '@greenwood/plugin-adapter-vercel@0.35.0-alpha.6(@greenwood/cli@0.35.0-alpha.6)':
     dependencies:
-      '@greenwood/cli': 0.35.0-alpha.5
+      '@greenwood/cli': 0.35.0-alpha.6
 
-  '@greenwood/plugin-renderer-lit@0.35.0-alpha.5(@greenwood/cli@0.35.0-alpha.5)(lit@3.3.3)':
+  '@greenwood/plugin-renderer-lit@0.35.0-alpha.6(@greenwood/cli@0.35.0-alpha.6)(lit@3.3.3)':
     dependencies:
-      '@greenwood/cli': 0.35.0-alpha.5
+      '@greenwood/cli': 0.35.0-alpha.6
       '@lit-labs/ssr': 4.1.0
       '@lit-labs/ssr-client': 1.1.8
       lit: 3.3.3
