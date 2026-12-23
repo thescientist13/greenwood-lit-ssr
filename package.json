@@ -31,12 +31,14 @@
     "check": "tsc"
   },
   "dependencies": {
+    "@lit-labs/ssr": "^4.1.0",
+    "@lit-labs/ssr-dom-shim": "^1.6.0",
     "lit": "^3.3.3"
   },
   "devDependencies": {
-    "@greenwood/cli": "^0.35.0",
-    "@greenwood/plugin-adapter-vercel": "^0.35.0",
-    "@greenwood/plugin-renderer-lit": "^0.35.0",
+    "@greenwood/cli": "^0.35.2",
+    "@greenwood/plugin-adapter-vercel": "^0.35.2",
+    "@greenwood/plugin-renderer-lit": "^0.35.2",
     "typescript": "^6.0.3"
   }
 }
